@@ -118,32 +118,11 @@
   "seconds": 714,
   "voice": "af_heart"
  },
- "blog-post_25": {
-  "id": "tag:blogger.com,1999:blog-8580123717726621084.post-586502037921409636",
-  "url": "https://www.bookgistx.com/2026/10/blog-post_25.html",
-  "file": "blog-post_25.mp3",
-  "seconds": 24,
-  "voice": "af_heart"
- },
  "blog-post_24": {
   "id": "tag:blogger.com,1999:blog-8580123717726621084.post-8866726507871627255",
   "url": "https://www.bookgistx.com/2026/10/blog-post_24.html",
   "file": "blog-post_24.mp3",
   "seconds": 766,
-  "voice": "af_heart"
- },
- "nexus-by-yuval-noah-harari-book-summary": {
-  "id": "tag:blogger.com,1999:blog-8580123717726621084.post-2949427287703106472",
-  "url": "https://www.bookgistx.com/2026/10/nexus-by-yuval-noah-harari-book-summary.html",
-  "file": "nexus-by-yuval-noah-harari-book-summary.mp3",
-  "seconds": 24,
-  "voice": "af_heart"
- },
- "the-american-way-of-killing-by-malcolm": {
-  "id": "tag:blogger.com,1999:blog-8580123717726621084.post-450324413269465106",
-  "url": "https://www.bookgistx.com/2026/10/the-american-way-of-killing-by-malcolm.html",
-  "file": "the-american-way-of-killing-by-malcolm.mp3",
-  "seconds": 25,
   "voice": "af_heart"
  },
  "the-tall-lady-with-iceberg-by-anne": {
@@ -186,6 +165,13 @@
   "url": "https://www.bookgistx.com/2026/10/a-peoples-history-of-united-states-by.html",
   "file": "a-peoples-history-of-united-states-by.mp3",
   "seconds": 744,
+  "voice": "af_heart"
+ },
+ "a-history-of-world-in-6-glasses-by-tom": {
+  "id": "tag:blogger.com,1999:blog-8580123717726621084.post-8379522725161119287",
+  "url": "https://www.bookgistx.com/2026/10/a-history-of-world-in-6-glasses-by-tom.html",
+  "file": "a-history-of-world-in-6-glasses-by-tom.mp3",
+  "seconds": 793,
   "voice": "af_heart"
  }
 }
